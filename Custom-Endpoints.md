@@ -19,3 +19,19 @@ function fl_simple_example_custom_endpoint(){
  return 'Bite my shiny metal....';
 }
 ```
+
+This Endpoint is accessible at [your-site-root]/service/simple-example-custom-endpoint and will return the following
+``` javascript
+{"status": "success","data":"Bite my shiny metal...", "message":"","execution-time":0.00255799293518}
+```
+
+You’ll notice a couple things.
+
+First, the return value is accessible via the “data” property in the result JSON. This is not limited to scalar values anything that can be JSONified will work.
+
+Second, in the final endpoint URL any “_” in the function name has been converted to a “-“. There is absolutely no logical reason for this. There is a long story you won’t care about as to why this is the case, but bottom line the next update of Finglonger will have this quirk removed. For now you’ll have to put up with it.
+
+Finglonger includes two helper functions that can make writing your own custom Endpoints a bit easier, both of which are explained in the next section.
+
+## Custom Endpoint Helper Functions
+(coming soon)
