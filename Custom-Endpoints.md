@@ -5,8 +5,16 @@ As an example, perhaps the application you are building requires users to be abl
 
 In Finglonger Custom Endpoints are facilitated through the The Central Bureaucracy.
 
+
+***
+
+
 ## The Central Bureaucracy
 The Central Bureaucracy in simplest terms is the folder where the code for all of your custom endpoints will reside.  You can find it in the root of the Finglonger package.  The folder is named **central-bureaucracy** and in that folder is a file named **business-factory-example.php** which contains code for a trivial sample Custom Endpoint, the structure of which will be explained in the next section
+
+
+***
+
 
 ## Structure of a Custom Endpoint in Finglonger
 Finglonger is generally indifferent about how you structure your Custom Endpoints
@@ -32,6 +40,10 @@ First, the return value is accessible via the “data” property in the result 
 Second, in the final endpoint URL any “_” in the function name has been converted to a “-“. There is absolutely no logical reason for this. There is a long story you won’t care about as to why this is the case, but bottom line the next update of Finglonger will have this quirk removed. For now you’ll have to put up with it.
 
 Finglonger includes two helper functions that can make writing your own custom Endpoints a bit easier, both of which are explained in the next section.
+
+
+***
+
 
 ## Custom Endpoint Helper Functions
 (coming soon)
