@@ -3,6 +3,10 @@ Create a new table in phpMyAdmin. Name it whatever is appropriate for your conte
 
 Insert some content into your database.
 
+
+***
+
+
 ## Adding your resource in MOM
 Login to the MOM panel using the credentials you set during the setup process. Click on resources in the left hand nav. You should see your table under the available resource tab.
 
@@ -16,8 +20,16 @@ You can now navigate to finglonger/services/{your-resource} and should see the d
 
 You can also test the GET request right from that page using the big GET button under the test the response section.
 
+
+***
+
+
 ## Calling the resource in your App
 (coming soon)
+
+
+***
+
 
 ## Relational Data (Advanced)
 (coming soon)
