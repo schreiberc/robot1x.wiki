@@ -25,7 +25,16 @@ You can also test the GET request right from that page using the big GET button 
 
 
 ## Calling the resource in your App
-(coming soon)
+Inside your javascript application its as simple as adding an AJAX call to the resource you created.
+Example: (replace {your-resource} with one from your active resource tab in MOM) 
+``` javascript
+$.ajax({
+   url: "api/service/{your-resource}",
+   dataType: 'json'
+}).done(function(data) {        
+   console.log(data);
+});
+```
 
 
 ***
