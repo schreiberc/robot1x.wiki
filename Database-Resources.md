@@ -41,4 +41,6 @@ $.ajax({
 
 
 ## Relational Data (Advanced)
-(coming soon)
+If you have a table that contains a foreign key from another table, you can structure your resources to retrieve the information you want.
+
+For example, if you have a table called brands and a table called cars. Your car table may have a foreign key of brand_id to associated with the specific brand.
