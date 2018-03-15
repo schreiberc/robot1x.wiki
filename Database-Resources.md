@@ -40,7 +40,71 @@ $.ajax({
 ***
 
 
-## Relational Data (Advanced)
+## Relational Data
 If you have a table that contains a foreign key from another table, you can structure your resources to retrieve the information you want.
 
-For example, if you have a table called brands and a table called cars. Your car table may have a foreign key of brand_id to associated with the specific brand.
+For example, if you have a table called brands and a table called cars. Your car table may have a foreign key of brand_id to associated with the specific brand. Your two tables might look like this.
+
+**Brands**
+
+brand_id | label
+-------- | ---------
+1 | Toyota
+2 | Honda
+
+**Cars**
+
+car_id   | label     | brand_id
+-------- | --------- | -----------
+1 | Corolla | 1
+2 | Civic | 2
+
+If your foreign key is set you can hit /service/brands and retrieve all brands and items in that brand
+``` json
+{
+   "status":"success",
+   "data":[
+      {
+         "brand_id":1,
+         "label":"Toyota",
+         "cars":[
+            {
+               "car_id":1,
+               "label":"Corolla",
+               "brand_id":1
+            }
+         ]
+      },
+      {
+         "brand_id":2,
+         "label":"Honda",
+         "cars":[
+            {
+               "car_id":2,
+               "label":"Civic",
+               "brand_id":2
+            }
+         ]
+      }
+   ],
+   "message":"",
+   "execution-time":0.0037739276886
+}
+```
+
+Alternatively you can also hit the cars resource and restrict the list based on brand_id like this:
+/service/cars?brand_id=1
+``` json
+{
+   "status":"success",
+   "data":[
+      {
+         "car_id":1,
+         "label":"Corolla",
+         "brand_id":1
+      }
+   ],
+   "message":"",
+   "execution-time":0.00375914573669
+}
+```
