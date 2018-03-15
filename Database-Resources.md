@@ -59,7 +59,7 @@ car_id   | label     | brand_id
 1 | Corolla | 1
 2 | Civic | 2
 
-If your foreign key is set you can hit /service/brands and retrieve all brands and items in that brand
+If your foreign key is set you can hit /service/brands and retrieve all brands and cars under that brand
 ``` json
 {
    "status":"success",
