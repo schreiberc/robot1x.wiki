@@ -1,4 +1,4 @@
-## Welcome to the finglonger wiki!
+## Welcome to the robot1x wiki!
 
 Get started with [Setup and Installation](./Setup-&-Installation)
 
