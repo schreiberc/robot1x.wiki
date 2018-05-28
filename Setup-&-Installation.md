@@ -1,7 +1,7 @@
-## Download Finglonger
-[Click here](http://finglonger.io) to download the latest version of finglonger.
+## Download Robot1x
+[Click here](http://robot1x.io) to download the latest version of robot1x.
 
-Unzip it and place the finglonger folder inside your projects root. You can rename the folder to whatever you like. But in this demo we will be referencing it as /finglonger/.
+Unzip it and place the robot1x folder inside your projects root. You can rename the folder to whatever you like. But in this demo we will be referencing it as /robot1x/.
 
 
 ***
@@ -23,7 +23,7 @@ Once you have a database, save your username, database name & password in a safe
 
 
 ## Running the Setup Page
-Navigate to where you installed finglonger in your browser. You should be redirect to the finglonger setup page (/setup).
+Navigate to where you installed robot1x in your browser. You should be redirect to the robot1x setup page (/setup).
 
 Enter your database details you took note of earlier and enter the login information you'd like to use to access the MOM panel.
 
@@ -40,6 +40,6 @@ If you happen to move your install or just want to link to a new database (perha
 
 If you've used WordPress this is very similar to the wp-config.php file.
 
-The config file can be found inside your finglonger directory at /service/finglonger/Setup/db_config.php
+The config file can be found inside your robot1x directory at /service/robot1x/Setup/db_config.php
 
 Replace the content here with your new database credentials.
