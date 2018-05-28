@@ -16,7 +16,7 @@ On the resource page you will see a GET, POST & DELETE toggle for each user type
 
 Open is the free user type that you don't need to be logged-in to see. Toggle the GET switch on for open and click save.
 
-You can now navigate to finglonger/services/{your-resource} and should see the dummy content you populated earlier.
+You can now navigate to robot1x/services/{your-resource} and should see the dummy content you populated earlier.
 
 You can also test the GET request right from that page using the big GET button under the test the response section.
 
